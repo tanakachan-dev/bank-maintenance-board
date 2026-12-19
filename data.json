@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:48:27.071897+09:00",
+ "updated": "2026-12-20T08:47:30.556536+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -293,23 +293,12 @@
    "regular": "1・4・7・10月の最終火曜 1:00–6:00（全体）／日曜未明に一部機能停止あり",
    "note": null,
    "fetch_ok": true,
-   "items": [
-    {
-     "title": "FXサービスの停止のお知らせ（12月19日）",
-     "url": "https://www.paypay-bank.co.jp/news/2026/1214-02.html",
-     "date": "2026-12-19",
-     "posted_date": null,
-     "event_date": "2026-12-19",
-     "services": [
-      "アプリ"
-     ]
-    }
-   ],
+   "items": [],
    "diag": {
-    "status": "ok",
+    "status": "all_past",
     "raw_count": 4,
-    "kept_count": 1,
-    "dropped_past": 3,
+    "kept_count": 0,
+    "dropped_past": 4,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -376,29 +365,17 @@
    "regular": "毎月第2土曜の翌日曜 0:00–7:00／カードローン：毎週月曜 1:00–5:00",
    "note": null,
    "fetch_ok": true,
-   "items": [
-    {
-     "title": "【振込サービス】システムメンテナンスのお知らせ メンテナンス日時 2026年12月19日（土）6：00 ～ 20：00",
-     "url": "https://www.jibunbank.co.jp/maintenance/",
-     "date": "2026-12-20",
-     "posted_date": null,
-     "event_date": "2026-12-20",
-     "services": [
-      "振込"
-     ],
-     "period": "2026年12月20日（日）0：50 ～ 6：10"
-    }
-   ],
+   "items": [],
    "diag": {
-    "status": "ok",
+    "status": "all_past",
     "raw_count": 3,
-    "kept_count": 1,
-    "dropped_past": 0,
+    "kept_count": 0,
+    "dropped_past": 1,
     "dropped_undated": 0,
     "parsers": [
      "text_block"
     ],
-    "latest_seen": "2026-12-20",
+    "latest_seen": "2026-12-19",
     "sources": [
      {
       "url": "https://www.jibunbank.co.jp/maintenance/",
@@ -565,12 +542,13 @@
    "fetch_ok": true,
    "items": [],
    "diag": {
-    "status": "no_notice",
-    "raw_count": 0,
+    "status": "all_past",
+    "raw_count": 1,
     "kept_count": 0,
     "dropped_past": 0,
-    "dropped_undated": 0,
+    "dropped_undated": 1,
     "parsers": [
+     "link_list",
      "none"
     ],
     "latest_seen": null,
@@ -578,8 +556,8 @@
      {
       "url": "https://www.juroku.co.jp/oshirase_personal/",
       "ok": true,
-      "raw": 0,
-      "parser": "none"
+      "raw": 1,
+      "parser": "link_list"
      },
      {
       "url": "https://www.16fg.co.jp/news/16bank/",
