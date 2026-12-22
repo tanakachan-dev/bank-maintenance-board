@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:36:03.528003+09:00",
+ "updated": "2026-12-23T01:19:11.319648+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -931,21 +931,12 @@
    "regular": "",
    "note": null,
    "fetch_ok": true,
-   "items": [
-    {
-     "title": "2026年12月15日 「住宅ローン正式審査WEB申込」のシステムメンテナンスのお知らせ",
-     "url": "https://www.gunmabank.co.jp/info/gbnotice/gbnotice20261215.html",
-     "date": "2026-12-15",
-     "posted_date": "2026-12-15",
-     "event_date": "2026-12-22",
-     "services": []
-    }
-   ],
+   "items": [],
    "diag": {
-    "status": "ok",
+    "status": "all_past",
     "raw_count": 4,
-    "kept_count": 1,
-    "dropped_past": 3,
+    "kept_count": 0,
+    "dropped_past": 4,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -1136,6 +1127,16 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "iOS 18未満の端末における福岡銀行アプリの一部機能の利用停止について",
+     "url": "https://www.fukuokabank.co.jp/announcement/important/y2026/20261222.html",
+     "date": "2026-12-24",
+     "posted_date": null,
+     "event_date": "2026-12-24",
+     "services": [
+      "アプリ"
+     ]
+    },
+    {
      "title": "（12/21 14:00現在）ホームページの臨時メンテナンスに伴う一部機能・サービス等の停止について",
      "url": "https://www.fukuokabank.co.jp/announcement/important/y2026/1217.html",
      "date": "2027-12-17",
@@ -1171,8 +1172,8 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 4,
-    "kept_count": 3,
+    "raw_count": 5,
+    "kept_count": 4,
     "dropped_past": 1,
     "dropped_undated": 0,
     "parsers": [
@@ -1183,7 +1184,7 @@
      {
       "url": "https://www.fukuokabank.co.jp/announcement/important/",
       "ok": true,
-      "raw": 4,
+      "raw": 5,
       "parser": "link_list"
      }
     ]
