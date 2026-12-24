@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:06:31.588981+09:00",
+ "updated": "2026-12-24T10:15:18.309109+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -347,8 +347,7 @@
       "ATM",
       "振込",
       "アプリ"
-     ],
-     "period": "2026年12月24日（木）午前1:00～午前7:00"
+     ]
     }
    ],
    "diag": {
@@ -872,6 +871,15 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "【重要】ちばぎんマイアクセスのシステムメンテナンスのお知らせ（サービス臨時休止）",
+     "url": "https://www.chibabank.co.jp/notices/notices20261223_01",
+     "date": "2026-12-31",
+     "posted_date": "2026-12-23",
+     "event_date": "2026-12-31",
+     "services": [],
+     "period": "2026年12月31日(木)22:00～2027年1月1日(金)6:00"
+    },
+    {
      "title": "来店予約サービス システムメンテナンスのお知らせ",
      "url": "https://www.chibabank.co.jp/notices/notices20261222_01",
      "date": "2026-12-30",
@@ -894,8 +902,8 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 2,
-    "kept_count": 2,
+    "raw_count": 3,
+    "kept_count": 3,
     "dropped_past": 0,
     "dropped_undated": 0,
     "parsers": [
@@ -906,7 +914,7 @@
      {
       "url": "https://www.chibabank.co.jp/sitemap/www.chibabank.co.jp/sitemap_notices_0.xml",
       "ok": true,
-      "raw": 2,
+      "raw": 3,
       "parser": "sitemap"
      }
     ]
@@ -954,19 +962,19 @@
    "items": [],
    "diag": {
     "status": "all_past",
-    "raw_count": 4,
+    "raw_count": 2,
     "kept_count": 0,
-    "dropped_past": 4,
+    "dropped_past": 2,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-12-18",
+    "latest_seen": "2026-10-09",
     "sources": [
      {
       "url": "https://www.gunmabank.co.jp/info/gbnotice/",
       "ok": true,
-      "raw": 4,
+      "raw": 2,
       "parser": "link_list"
      }
     ]
