@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:47:08.705143+09:00",
+ "updated": "2026-12-28T09:48:17.833227+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -410,22 +410,21 @@
    "fetch_ok": true,
    "items": [],
    "diag": {
-    "status": "all_past",
-    "raw_count": 2,
+    "status": "no_notice",
+    "raw_count": 0,
     "kept_count": 0,
-    "dropped_past": 1,
+    "dropped_past": 0,
     "dropped_undated": 0,
     "parsers": [
-     "none",
-     "text_block"
+     "none"
     ],
-    "latest_seen": "2026-12-25",
+    "latest_seen": null,
     "sources": [
      {
       "url": "https://www.aeonbank.co.jp/maintenance/",
       "ok": true,
-      "raw": 2,
-      "parser": "text_block"
+      "raw": 0,
+      "parser": "none"
      },
      {
       "url": "https://www.aeonbank.co.jp/news/",
@@ -622,10 +621,10 @@
    "fetch_ok": true,
    "items": [
     {
-     "title": "2026年12月07日 お知らせ システムメンテナンスに伴う一部ATMサービス休止について",
-     "url": "https://www.aichibank.co.jp/important_infomation/details/261207.html",
+     "title": "2026年12月28日 お知らせ システムメンテナンスに伴う一部ATMサービス休止について",
+     "url": "https://www.aichibank.co.jp/important_infomation/details/261228.html",
      "date": "2027-01-07",
-     "posted_date": "2026-12-07",
+     "posted_date": "2026-12-28",
      "event_date": "2027-01-07",
      "services": [
       "ATM"
@@ -635,7 +634,7 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 10,
+    "raw_count": 11,
     "kept_count": 1,
     "dropped_past": 4,
     "dropped_undated": 0,
@@ -647,7 +646,7 @@
      {
       "url": "https://www.aichibank.co.jp/important_infomation/",
       "ok": true,
-      "raw": 10,
+      "raw": 11,
       "parser": "link_list"
      }
     ]
@@ -665,9 +664,9 @@
    "items": [],
    "diag": {
     "status": "all_past",
-    "raw_count": 1,
+    "raw_count": 2,
     "kept_count": 0,
-    "dropped_past": 1,
+    "dropped_past": 2,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -683,7 +682,7 @@
      {
       "url": "https://www.meigin.com/",
       "ok": true,
-      "raw": 1,
+      "raw": 2,
       "parser": "link_list"
      }
     ]
@@ -730,6 +729,15 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "2026/12/28 メンテナンス 「よくあるご質問（FAQシステム）」のシステムメンテナンス実施について",
+     "url": "https://www.33bank.co.jp/news/oshirase20261228.html",
+     "date": "2027-01-09",
+     "posted_date": "2026-12-28",
+     "event_date": "2027-01-09",
+     "services": [],
+     "period": "2027年1月9日（土） 22：00 ～ 2027年1月10日（日）4：00"
+    },
+    {
      "title": "2026/12/14 お知らせ 臨時メンテナンスに伴うATMサービス等の営業時間短縮について",
      "url": "https://www.33bank.co.jp/news/oshirase20261214.pdf",
      "date": "2026-12-14",
@@ -742,19 +750,19 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 4,
-    "kept_count": 1,
+    "raw_count": 5,
+    "kept_count": 2,
     "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-12-14",
+    "latest_seen": "2027-01-09",
     "sources": [
      {
       "url": "https://www.33bank.co.jp/",
       "ok": true,
-      "raw": 4,
+      "raw": 5,
       "parser": "link_list"
      }
     ]
@@ -807,17 +815,6 @@
    "fetch_ok": true,
    "items": [
     {
-     "title": "個人向けローンのインターネット申し込み受付一時停止のお知らせ",
-     "url": "https://www.shizuokabank.co.jp/notice/detail/20261225_xPO/",
-     "date": "2026-12-28",
-     "posted_date": "2026-12-25",
-     "event_date": "2026-12-28",
-     "services": [
-      "カード"
-     ],
-     "period": "2026年12月28日（月）0:00～5:00"
-    },
-    {
      "title": "反復利用型マイカーローンの極度額変更の申込一時停止のお知らせ",
      "url": "https://www.shizuokabank.co.jp/notice/detail/20261202_RuJ/",
      "date": "2026-12-16",
@@ -842,8 +839,8 @@
    "diag": {
     "status": "ok",
     "raw_count": 7,
-    "kept_count": 3,
-    "dropped_past": 2,
+    "kept_count": 2,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "json"
