@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:32:05.757905+09:00",
+ "updated": "2026-12-30T01:52:40.700002+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -256,14 +256,12 @@
    "fetch_ok": true,
    "items": [
     {
-     "title": "SBI証券 SBI証券残高照会 SBIハイブリッド預金の入出金 SBIハイブリッド預金の出金可能額表示 SBI証券の各種サービスのお申込み SBI証券同時口座開設申込 ※1月2日(土)は終日システムメンテナンスのため、SBIハイブリッド預金",
+     "title": "12月15日(火)17:00 〜 1月31日(日)23:59 WEBサイト・アプリ 一部のクラウド会計ソフト、家計簿サービス等との口座情報連携サービス ※なお、本メンテナンスは、API接続に関する安全性を確認するために実施するものであり、不",
      "url": "https://www.netbk.co.jp/contents/company/info/maintenance/",
      "date": "2027-01-01",
      "posted_date": null,
      "event_date": "2027-01-01",
      "services": [
-      "ATM",
-      "振込",
       "アプリ"
      ],
      "period": "1月1日 ～ 3日 0:00"
@@ -271,7 +269,7 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 18,
+    "raw_count": 16,
     "kept_count": 1,
     "dropped_past": 4,
     "dropped_undated": 0,
@@ -284,7 +282,7 @@
      {
       "url": "https://www.netbk.co.jp/contents/company/info/maintenance/",
       "ok": true,
-      "raw": 3,
+      "raw": 1,
       "parser": "text_block"
      },
      {
@@ -662,17 +660,35 @@
    "regular": "",
    "note": null,
    "fetch_ok": true,
-   "items": [],
+   "items": [
+    {
+     "title": "一部サービスの一時停止にともなうご利用方法の変更について(12月29日17時現在) 別ウィンドウでPDFを開きます",
+     "url": "https://www.meigin.com/important/files/20261229_oshirase_1.pdf",
+     "date": "2026-12-29",
+     "posted_date": null,
+     "event_date": "2026-12-29",
+     "services": []
+    },
+    {
+     "title": "2026/12/29 名古屋銀行経営者向けフリーローン「ジャストタイム」WEB受付システム一時停止について 別ウィンドウでPDFを開きます",
+     "url": "https://www.meigin.com/news/files/20261229_oshirase.pdf",
+     "date": "2026-12-30",
+     "posted_date": "2026-12-29",
+     "event_date": "2026-12-30",
+     "services": [],
+     "period": "2026 年 12 月 30 日 （ 水 ） 午後 8 時 から 2027 年 1 月 4 日 （ 月 ） 午前 8 時"
+    }
+   ],
    "diag": {
-    "status": "all_past",
-    "raw_count": 2,
-    "kept_count": 0,
-    "dropped_past": 2,
+    "status": "ok",
+    "raw_count": 3,
+    "kept_count": 2,
+    "dropped_past": 1,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-12-23",
+    "latest_seen": "2026-12-30",
     "sources": [
      {
       "url": "https://www.meigin.com/kojin/bankstage/news/",
@@ -683,7 +699,7 @@
      {
       "url": "https://www.meigin.com/",
       "ok": true,
-      "raw": 2,
+      "raw": 3,
       "parser": "link_list"
      }
     ]
@@ -730,6 +746,18 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "2026/12/29 お知らせ 33みらい彩りラップ Webサービスの一時停止について",
+     "url": "https://www.33bank.co.jp/news/oshirase20261229.html",
+     "date": "2026-12-31",
+     "posted_date": "2026-12-29",
+     "event_date": "2026-12-31",
+     "services": [
+      "アプリ",
+      "投信"
+     ],
+     "period": "2026年12月31日（木）午前3時～2027年1月4日（月）午前6時"
+    },
+    {
      "title": "2026/12/28 メンテナンス 「よくあるご質問（FAQシステム）」のシステムメンテナンス実施について",
      "url": "https://www.33bank.co.jp/news/oshirase20261228.html",
      "date": "2027-01-09",
@@ -751,9 +779,9 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 5,
-    "kept_count": 2,
-    "dropped_past": 3,
+    "raw_count": 6,
+    "kept_count": 3,
+    "dropped_past": 2,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -763,7 +791,7 @@
      {
       "url": "https://www.33bank.co.jp/",
       "ok": true,
-      "raw": 5,
+      "raw": 6,
       "parser": "link_list"
      }
     ]
@@ -778,22 +806,32 @@
    "regular": "",
    "note": null,
    "fetch_ok": true,
-   "items": [],
+   "items": [
+    {
+     "title": "株式会社クレディセゾンWEBシステム利用停止のお知らせ",
+     "url": "https://www.hekishin.jp/news/files/20261229_2.pdf",
+     "date": "2026-12-30",
+     "posted_date": null,
+     "event_date": "2026-12-30",
+     "services": [],
+     "period": "2026年12月30日（水）20：00 ～ 2027 年 1 月 4 日（月）8：00"
+    }
+   ],
    "diag": {
-    "status": "all_past",
-    "raw_count": 17,
-    "kept_count": 0,
-    "dropped_past": 5,
+    "status": "ok",
+    "raw_count": 18,
+    "kept_count": 1,
+    "dropped_past": 4,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": null,
+    "latest_seen": "2026-12-30",
     "sources": [
      {
       "url": "https://www.hekishin.jp/news/",
       "ok": true,
-      "raw": 11,
+      "raw": 12,
       "parser": "link_list"
      },
      {
@@ -958,6 +996,17 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "2026年12月29日 フリーローン「おまとめ太郎」WEB完結サービス システムメンテナンスのお知らせ",
+     "url": "https://www.gunmabank.co.jp/info/gbnotice/gbnotice20261229.html",
+     "date": "2026-12-30",
+     "posted_date": "2026-12-29",
+     "event_date": "2026-12-30",
+     "services": [
+      "アプリ"
+     ],
+     "period": "2026年12月30日（水）20:00～2027年1月4日（月）8:00"
+    },
+    {
      "title": "2026年12月28日 融資関連各種サービスのシステムメンテナンスのお知らせ",
      "url": "https://www.gunmabank.co.jp/info/gbnotice/gbnotice20261228.html",
      "date": "2026-12-31",
@@ -969,8 +1018,8 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 3,
-    "kept_count": 1,
+    "raw_count": 4,
+    "kept_count": 2,
     "dropped_past": 2,
     "dropped_undated": 0,
     "parsers": [
@@ -981,7 +1030,7 @@
      {
       "url": "https://www.gunmabank.co.jp/info/gbnotice/",
       "ok": true,
-      "raw": 3,
+      "raw": 4,
       "parser": "link_list"
      }
     ]
@@ -1187,9 +1236,9 @@
     {
      "title": "福岡銀行アプリの一部機能の利用停止対象となるiOSバージョンの変更について",
      "url": "https://www.fukuokabank.co.jp/announcement/important/y2026/20261229.html",
-     "date": "2026-12-29",
+     "date": "2026-12-31",
      "posted_date": null,
-     "event_date": "2026-12-29",
+     "event_date": "2026-12-31",
      "services": [
       "アプリ"
      ]
