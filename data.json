@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:35:59.144728+09:00",
+ "updated": "2026-12-29T12:32:05.757905+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -108,6 +108,16 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "「ゆうちょの国際送金」のサービス一時停止・年末年始に予定していたシステムメンテナンスについて（2026年12月29日更新）",
+     "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002560.html",
+     "date": "2026-12-29",
+     "posted_date": null,
+     "event_date": "2026-12-29",
+     "services": [
+      "振込"
+     ]
+    },
+    {
      "title": "ゆうちょダイレクト等の投資信託取引画面の一部変更およびシステムメンテナンスのお知らせ",
      "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002543.html",
      "date": "2027-01-01",
@@ -133,9 +143,9 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 46,
-    "kept_count": 2,
-    "dropped_past": 3,
+    "raw_count": 47,
+    "kept_count": 3,
+    "dropped_past": 2,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -145,7 +155,7 @@
      {
       "url": "https://www.jp-bank.japanpost.jp/news/2026/news_2026.html",
       "ok": true,
-      "raw": 46,
+      "raw": 47,
       "parser": "link_list"
      }
     ]
@@ -1175,6 +1185,16 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "福岡銀行アプリの一部機能の利用停止対象となるiOSバージョンの変更について",
+     "url": "https://www.fukuokabank.co.jp/announcement/important/y2026/20261229.html",
+     "date": "2026-12-29",
+     "posted_date": null,
+     "event_date": "2026-12-29",
+     "services": [
+      "アプリ"
+     ]
+    },
+    {
      "title": "（12/21 14:00現在）ホームページの臨時メンテナンスに伴う一部機能・サービス等の停止について",
      "url": "https://www.fukuokabank.co.jp/announcement/important/y2026/1217.html",
      "date": "2027-12-17",
@@ -1210,9 +1230,9 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 5,
-    "kept_count": 3,
-    "dropped_past": 2,
+    "raw_count": 6,
+    "kept_count": 4,
+    "dropped_past": 1,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -1222,7 +1242,7 @@
      {
       "url": "https://www.fukuokabank.co.jp/announcement/important/",
       "ok": true,
-      "raw": 5,
+      "raw": 6,
       "parser": "link_list"
      }
     ]
