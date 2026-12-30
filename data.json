@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:48:25.050217+09:00",
+ "updated": "2026-12-31T03:56:31.403690+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -464,30 +464,28 @@
    "official": "https://www.sevenbank.co.jp/support/important.html",
    "regular": "",
    "note": null,
-   "fetch_ok": true,
+   "fetch_ok": false,
    "items": [],
    "diag": {
-    "status": "all_past",
-    "raw_count": 16,
+    "status": "fetch_failed",
+    "raw_count": 0,
     "kept_count": 0,
-    "dropped_past": 5,
+    "dropped_past": 0,
     "dropped_undated": 0,
-    "parsers": [
-     "link_list"
-    ],
-    "latest_seen": "2026-07-15",
+    "parsers": [],
+    "latest_seen": null,
     "sources": [
      {
       "url": "https://www.sevenbank.co.jp/support/important.html",
-      "ok": true,
-      "raw": 14,
-      "parser": "link_list"
+      "ok": false,
+      "raw": 0,
+      "parser": "fetch_failed"
      },
      {
       "url": "https://www.sevenbank.co.jp/",
-      "ok": true,
-      "raw": 2,
-      "parser": "link_list"
+      "ok": false,
+      "raw": 0,
+      "parser": "fetch_failed"
      }
     ]
    }
@@ -545,21 +543,21 @@
    "fetch_ok": true,
    "items": [],
    "diag": {
-    "status": "no_notice",
-    "raw_count": 0,
+    "status": "all_past",
+    "raw_count": 1,
     "kept_count": 0,
     "dropped_past": 0,
-    "dropped_undated": 0,
+    "dropped_undated": 1,
     "parsers": [
-     "none"
+     "link_list"
     ],
     "latest_seen": null,
     "sources": [
      {
       "url": "https://www.okb.co.jp/",
       "ok": true,
-      "raw": 0,
-      "parser": "none"
+      "raw": 1,
+      "parser": "link_list"
      }
     ]
    }
@@ -655,7 +653,7 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 11,
+    "raw_count": 10,
     "kept_count": 1,
     "dropped_past": 4,
     "dropped_undated": 0,
@@ -667,7 +665,7 @@
      {
       "url": "https://www.aichibank.co.jp/important_infomation/",
       "ok": true,
-      "raw": 11,
+      "raw": 10,
       "parser": "link_list"
      }
     ]
@@ -684,10 +682,10 @@
    "fetch_ok": true,
    "items": [
     {
-     "title": "一部サービスの一時停止にともなうご利用方法の変更について(12月29日17時現在) 別ウィンドウでPDFを開きます",
+     "title": "2026/12/29 一部サービスの一時停止にともなうご利用方法の変更について(12月29日17時現在) 別ウィンドウでPDFを開きます",
      "url": "https://www.meigin.com/important/files/20261229_oshirase_1.pdf",
      "date": "2026-12-29",
-     "posted_date": null,
+     "posted_date": "2026-12-29",
      "event_date": "2026-12-29",
      "services": []
     },
@@ -772,7 +770,7 @@
      "url": "https://www.33bank.co.jp/news/oshirase20261230_2.html",
      "date": "2026-12-30",
      "posted_date": "2026-12-30",
-     "event_date": "2026-12-30",
+     "event_date": "2027-01-04",
      "services": [
       "投信"
      ]
@@ -842,9 +840,9 @@
     {
      "title": "【ホームページ・へきしんアプリ】「よくあるご質問」の一時利用停止",
      "url": "https://www.hekishin.jp/news/files/20261230_2.pdf",
-     "date": "2026-12-30",
+     "date": "2027-01-09",
      "posted_date": null,
-     "event_date": "2026-12-30",
+     "event_date": "2027-01-09",
      "services": [
       "アプリ"
      ]
@@ -868,7 +866,7 @@
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-12-30",
+    "latest_seen": "2027-01-09",
     "sources": [
      {
       "url": "https://www.hekishin.jp/news/",
@@ -959,11 +957,11 @@
     {
      "title": "来店予約サービス システムメンテナンスのお知らせ",
      "url": "https://www.chibabank.co.jp/notices/notices20261222_01",
-     "date": "2026-12-30",
+     "date": "2027-01-18",
      "posted_date": "2026-12-22",
-     "event_date": "2026-12-30",
+     "event_date": "2027-01-18",
      "services": [],
-     "period": "2026年12月30日（水）22:00 ～ 12月31日（木）2:00"
+     "period": "2027年1月18日（月）5:30 ～ 6:30"
     },
     {
      "title": "【重要】ちばぎんアプリのシステムメンテナンスのお知らせ（サービス臨時休止）",
@@ -986,7 +984,7 @@
     "parsers": [
      "sitemap"
     ],
-    "latest_seen": "2026-12-31",
+    "latest_seen": "2027-01-18",
     "sources": [
      {
       "url": "https://www.chibabank.co.jp/sitemap/www.chibabank.co.jp/sitemap_notices_0.xml",
@@ -1086,35 +1084,22 @@
    "official": "https://bank.82group.jp/news/",
    "regular": "インターネットバンキング：毎週日曜 0:00–6:00",
    "note": null,
-   "fetch_ok": true,
-   "items": [
-    {
-     "title": "【重要】iOS18.7.7未満の端末における八十二長野銀行アプリの利用停止について",
-     "url": "https://bank.82group.jp/news/2026/20261225.html",
-     "date": "2026-12-30",
-     "posted_date": null,
-     "event_date": "2026-12-30",
-     "services": [
-      "アプリ"
-     ]
-    }
-   ],
+   "fetch_ok": false,
+   "items": [],
    "diag": {
-    "status": "ok",
-    "raw_count": 1,
-    "kept_count": 1,
+    "status": "fetch_failed",
+    "raw_count": 0,
+    "kept_count": 0,
     "dropped_past": 0,
     "dropped_undated": 0,
-    "parsers": [
-     "link_list"
-    ],
-    "latest_seen": "2026-12-30",
+    "parsers": [],
+    "latest_seen": null,
     "sources": [
      {
       "url": "https://bank.82group.jp/news/2026/index.html",
-      "ok": true,
-      "raw": 1,
-      "parser": "link_list"
+      "ok": false,
+      "raw": 0,
+      "parser": "fetch_failed"
      }
     ]
    }
@@ -1161,19 +1146,19 @@
    "items": [],
    "diag": {
     "status": "all_past",
-    "raw_count": 3,
+    "raw_count": 4,
     "kept_count": 0,
-    "dropped_past": 3,
+    "dropped_past": 4,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-09-05",
+    "latest_seen": "2026-12-30",
     "sources": [
      {
       "url": "https://www.hokugin.co.jp/info/",
       "ok": true,
-      "raw": 3,
+      "raw": 4,
       "parser": "link_list"
      }
     ]
@@ -1234,6 +1219,15 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "2026年12月30日 個人 年末年始ホームページ一部サービスのメンテナンスのお知らせ",
+     "url": "https://www.fukuibank.co.jp/info/2026/info20261230.html",
+     "date": "2026-12-30",
+     "posted_date": "2026-12-30",
+     "event_date": "2026-12-30",
+     "services": [],
+     "period": "2026年12月30日（水）16時 ～ 2027年1月4日（月）9時頃"
+    },
+    {
      "title": "2026年12月28日 個人 年末年始における無担保ローンWEB完結サービス停止のお知らせ",
      "url": "https://www.fukuibank.co.jp/info/2026/info20261228.html",
      "date": "2026-12-28",
@@ -1247,19 +1241,19 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 16,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "raw_count": 17,
+    "kept_count": 2,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
     ],
-    "latest_seen": "2026-12-28",
+    "latest_seen": "2026-12-30",
     "sources": [
      {
       "url": "https://www.fukuibank.co.jp/info/",
       "ok": true,
-      "raw": 16,
+      "raw": 17,
       "parser": "link_list"
      }
     ]
