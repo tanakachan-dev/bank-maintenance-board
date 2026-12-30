@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:52:40.700002+09:00",
+ "updated": "2026-12-30T10:48:25.050217+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -181,13 +181,24 @@
       "アプリ"
      ],
      "period": "2027年5月3日(月祝)23時から2027年5月4日(火祝)17時"
+    },
+    {
+     "title": "【お知らせ】来店予約サービスの一時停止について(2026年12月30日)",
+     "url": "https://www.resonabank.co.jp/kojin/oshirase_s/2026/detail/oshirase_10431.html",
+     "date": "2026-12-30",
+     "posted_date": null,
+     "event_date": "2026-12-30",
+     "services": [
+      "アプリ"
+     ],
+     "period": "2026年12月30日（水）午後7時から 2027年1月4日（月）午前7時30分"
     }
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 15,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "raw_count": 16,
+    "kept_count": 2,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -197,7 +208,7 @@
      {
       "url": "https://www.resonabank.co.jp/kojin/oshirase/",
       "ok": true,
-      "raw": 15,
+      "raw": 16,
       "parser": "link_list"
      }
     ]
@@ -223,13 +234,24 @@
       "アプリ"
      ],
      "period": "2027年5月3日(月祝)23時から2027年5月4日(火祝)17時"
+    },
+    {
+     "title": "【お知らせ】来店予約サービスの一時停止について(2026年12月30日)",
+     "url": "https://www.saitamaresona.co.jp/kojin/oshirase_s/2026/detail/oshirase_10433.html",
+     "date": "2026-12-30",
+     "posted_date": null,
+     "event_date": "2026-12-30",
+     "services": [
+      "アプリ"
+     ],
+     "period": "2026年12月30日（水）午後7時から 2027年1月4日（月）午前7時30分"
     }
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 9,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "raw_count": 10,
+    "kept_count": 2,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -239,7 +261,7 @@
      {
       "url": "https://www.saitamaresona.co.jp/kojin/oshirase/",
       "ok": true,
-      "raw": 9,
+      "raw": 10,
       "parser": "link_list"
      }
     ]
@@ -746,6 +768,16 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "2026/12/30 お知らせ 33BK投信情報お知らせサービス 年末年始のサービス一部停止について",
+     "url": "https://www.33bank.co.jp/news/oshirase20261230_2.html",
+     "date": "2026-12-30",
+     "posted_date": "2026-12-30",
+     "event_date": "2026-12-30",
+     "services": [
+      "投信"
+     ]
+    },
+    {
      "title": "2026/12/29 お知らせ 33みらい彩りラップ Webサービスの一時停止について",
      "url": "https://www.33bank.co.jp/news/oshirase20261229.html",
      "date": "2026-12-31",
@@ -779,9 +811,9 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 6,
-    "kept_count": 3,
-    "dropped_past": 2,
+    "raw_count": 7,
+    "kept_count": 4,
+    "dropped_past": 1,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -791,7 +823,7 @@
      {
       "url": "https://www.33bank.co.jp/",
       "ok": true,
-      "raw": 6,
+      "raw": 7,
       "parser": "link_list"
      }
     ]
@@ -808,6 +840,16 @@
    "fetch_ok": true,
    "items": [
     {
+     "title": "【ホームページ・へきしんアプリ】「よくあるご質問」の一時利用停止",
+     "url": "https://www.hekishin.jp/news/files/20261230_2.pdf",
+     "date": "2026-12-30",
+     "posted_date": null,
+     "event_date": "2026-12-30",
+     "services": [
+      "アプリ"
+     ]
+    },
+    {
      "title": "株式会社クレディセゾンWEBシステム利用停止のお知らせ",
      "url": "https://www.hekishin.jp/news/files/20261229_2.pdf",
      "date": "2026-12-30",
@@ -819,9 +861,9 @@
    ],
    "diag": {
     "status": "ok",
-    "raw_count": 18,
-    "kept_count": 1,
-    "dropped_past": 4,
+    "raw_count": 19,
+    "kept_count": 2,
+    "dropped_past": 3,
     "dropped_undated": 0,
     "parsers": [
      "link_list"
@@ -831,7 +873,7 @@
      {
       "url": "https://www.hekishin.jp/news/",
       "ok": true,
-      "raw": 12,
+      "raw": 13,
       "parser": "link_list"
      },
      {
