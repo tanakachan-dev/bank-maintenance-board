@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:53:26.396870+09:00",
+ "updated": "2027-01-01T10:49:53.936459+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -930,11 +930,11 @@
     {
      "title": "【重要】ちばぎんマイアクセスのシステムメンテナンスのお知らせ（サービス臨時休止）",
      "url": "https://www.chibabank.co.jp/notices/notices20261223_01",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "posted_date": "2026-12-23",
-     "event_date": "2026-12-31",
+     "event_date": "2027-01-01",
      "services": [],
-     "period": "2026年12月31日(木)22:00～2027年1月1日(金)6:00"
+     "period": "2027年1月1日(金)20:30～2027年1月2日(土)9:00"
     },
     {
      "title": "来店予約サービス システムメンテナンスのお知らせ",
@@ -966,7 +966,7 @@
     "parsers": [
      "sitemap"
     ],
-    "latest_seen": "2026-12-31",
+    "latest_seen": "2027-01-01",
     "sources": [
      {
       "url": "https://www.chibabank.co.jp/sitemap/www.chibabank.co.jp/sitemap_notices_0.xml",
