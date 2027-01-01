@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:49:53.936459+09:00",
+ "updated": "2027-01-02T01:59:25.845834+09:00",
  "banks": [
   {
    "id": "mizuho",
@@ -621,21 +621,21 @@
    "fetch_ok": true,
    "items": [],
    "diag": {
-    "status": "all_past",
-    "raw_count": 1,
+    "status": "no_notice",
+    "raw_count": 0,
     "kept_count": 0,
     "dropped_past": 0,
-    "dropped_undated": 1,
+    "dropped_undated": 0,
     "parsers": [
-     "link_list"
+     "none"
     ],
     "latest_seen": null,
     "sources": [
      {
       "url": "https://www.okb.co.jp/",
       "ok": true,
-      "raw": 1,
-      "parser": "link_list"
+      "raw": 0,
+      "parser": "none"
      }
     ]
    }
@@ -948,13 +948,13 @@
     {
      "title": "【重要】ちばぎんアプリのシステムメンテナンスのお知らせ（サービス臨時休止）",
      "url": "https://www.chibabank.co.jp/notices/notices20261215_01",
-     "date": "2026-12-31",
+     "date": "2027-01-02",
      "posted_date": "2026-12-15",
-     "event_date": "2026-12-31",
+     "event_date": "2027-01-02",
      "services": [
       "アプリ"
      ],
-     "period": "2026年12月31日（木）0:00～2027年1月1日（金）24:00"
+     "period": "2027年1月2日（土）22:00～2027年1月3日（日）8:00"
     }
    ],
    "diag": {
@@ -966,7 +966,7 @@
     "parsers": [
      "sitemap"
     ],
-    "latest_seen": "2027-01-01",
+    "latest_seen": "2027-01-02",
     "sources": [
      {
       "url": "https://www.chibabank.co.jp/sitemap/www.chibabank.co.jp/sitemap_notices_0.xml",
